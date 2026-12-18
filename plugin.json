@@ -1,0 +1,17 @@
+{
+  "name": "dat-ab-experiment-sample-size-stats",
+  "displayName": "A/B Test Power Calculation, Significance, and Peeking Prevention (Tính cỡ mẫu thử nghiệm A/B, độ tin cậy thống kê và chống nhìn trộm kết quả)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-ab-experiment-sample-size-stats",
+  "homepage": "https://github.com/vbc-official",
+  "description": "A/B Test Power Calculation, Significance, and Peeking Prevention | Tính cỡ mẫu thử nghiệm A/B, độ tin cậy thống kê và chống nhìn trộm kết quả - Tính toán cỡ mẫu cần thiết",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-ab-experiment-sample-size-stats (Tính cỡ mẫu thử nghiệm A/B, độ tin cậy thống kê và chống nhìn trộm kết quả) to my current task",
+    "Validate inputs and checklist for dat-ab-experiment-sample-size-stats"
+  ]
+}
